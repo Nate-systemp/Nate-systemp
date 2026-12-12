@@ -1,85 +1,162 @@
-<div align="center">
+# NATHANIEL PANGILINAN
 
-# Hey, I'm Nathaniel 👋
-### aka Nate-systemp
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D0D0F&height=180&section=header&text=NATHANIEL%20PANGILINAN&fontSize=34&fontColor=E5E7EB&fontAlignY=45&desc=DESIGN-MINDED%20%20%C2%B7%20%20CODE-DRIVEN&descSize=12&descAlignY=68&descColor=888888](https://capsule-render.vercel.app/api?type=rect\&color=0D0D0F\&height=180\&section=header\&text=NATHANIEL%20PANGILINAN\&fontSize=34\&fontColor=E5E7EB\&fontAlignY=45\&desc=DESIGN-MINDED%20%20%C2%B7%20%20CODE-DRIVEN\&descSize=12\&descAlignY=68\&descColor=888888)" width="100%" />
+\</p>
 
-*i code for fun — and sometimes for students* 🚀
+\<p align="center">
+&#x20; \<samp>FRONT-END DEVELOPER \&nbsp;·\&nbsp; UI/UX DESIGNER\</samp>
+\</p>
 
-[![Visitors](https://komarev.com/ghpvc/?username=Nate-systemp&color=6366f1&style=flat-square&label=profile+views)](https://github.com/Nate-systemp)
-[![Instagram](https://img.shields.io/badge/@nahtanIyel-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nahtanIyel/?hl=en)
-[![Facebook](https://img.shields.io/badge/Nateeedev-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/Nateeedev/)
+\<p align="center">
+&#x20; \<a href="[https://nateportfolio.vercel.app](https://nateportfolio.vercel.app)">PORTFOLIO\</a>
+&#x20; \&nbsp; / \&nbsp;
+&#x20; \<a href="[https://github.com/Nate-systemp](https://github.com/Nate-systemp)">GITHUB\</a>
+&#x20; \&nbsp; / \&nbsp;
+&#x20; \<a href="mailto\:YOUR_EMAIL">CONTACT\</a>
+\</p>
 
-</div>
-
----
-
-## About me
-
-- 🔭 Currently building: **Prodara** — a productivity dashboard for students
-- 💼 Working with: Flutter (Dart), TypeScript, JavaScript
-- 🎨 I love clean, bold-minimalist UI
-- 💬 Ask me about: app dev, web projects, or anything dev-related
-- ⚡ Fun fact: I code for fun
-
----
-
-## 🛠️ Tech stack
-
-<div align="center">
-
-### Languages
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-### Frameworks & Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Nate-systemp&style=flat-square&color=303030&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Nate-systemp\&style=flat-square\&color=303030\&label=PROFILE+VIEWS)" />
+\</p>
 
 ---
 
-## 📊 GitHub stats
+## 01 / INTRODUCTION
 
-<div align="center">
+### I build things for the web.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Nate-systemp&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nate-systemp&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+I'm Nathaniel, a graduating BSIT student and aspiring Front-End Developer with an interest in UI/UX design.
 
-</div>
+I enjoy transforming ideas into functional digital experiences — from thoughtful interfaces and responsive layouts to interactive applications.
 
----
+I care about the details: typography, spacing, accessibility, performance, and the little interactions that make software feel intuitive.
 
-## 🔥 Streak
+**Currently focused on**
 
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Nate-systemp&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-</div>
+- Building modern web applications.
+- Designing clean, accessible user interfaces.
+- Exploring frontend architecture and interactive experiences.
+- Turning concepts into real, usable products.
 
 ---
 
-## 🚀 Featured projects
+## 02 / TECHNOLOGY
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [Prodara](https://github.com/Nate-systemp/prodara) | Productivity dashboard for students — tasks, study habits & progress tracking | TypeScript |
-| [portfolio-2026](https://github.com/Nate-systemp/portfolio-2026) | My bold-minimalist portfolio | JavaScript |
-| [growbrain\_flutterV2](https://github.com/Nate-systemp/growbrain_flutterV2) | Flutter v2 brain growth app | Dart |
-| [visions-gallery-app](https://github.com/Nate-systemp/visions-gallery-app) | Gallery app powered by Gemini | - |
+### Tools of the trade.
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,vue,vite,tailwind,flutter&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,vue,vite,tailwind,flutter\&theme=dark)" />
+\</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,ps,wordpress,firebase,supabase,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=figma,ps,wordpress,firebase,supabase,git,github,vscode\&theme=dark)" />
+\</p>
+
+| Category           | Technologies                                    |
+| :----------------- | :---------------------------------------------- |
+| **Frontend**       | HTML, CSS, JavaScript, React, Vue.js            |
+| **Styling**        | Tailwind CSS, Responsive Design                 |
+| **UI/UX**          | Figma, Wireframing, Prototyping, Design Systems |
+| **Backend / BaaS** | Firebase, Supabase                              |
+| **Mobile**         | Flutter                                         |
+| **Tools**          | Git, GitHub, VS Code, WordPress                 |
 
 ---
 
-<div align="center">
+## 03 / SELECTED WORK
 
-*Thanks for stopping by! Drop a ⭐ on something if it helped you.*
+### Things I've been building.
 
-</div>
+\<table width="100%">
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>VANTAGE\</h3>
+&#x20;     \<p>A productivity platform designed to help users organize their work and stay focused.\</p>
+&#x20;     \<p>\<sub>REACT · VITE · SUPABASE\</sub>\</p>
+&#x20;     \<a href="[https://vantage-peach-ten.vercel.app/](https://vantage-peach-ten.vercel.app/)">VIEW PROJECT ↗\</a>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>GROWBRAIN\</h3>
+&#x20;     \<p>A teacher-led cognitive rehabilitation application designed for students with mild cognitive impairments.\</p>
+&#x20;     \<p>\<sub>FLUTTER · FIREBASE · FIGMA\</sub>\</p>
+&#x20;     \<sub>CAPSTONE PROJECT\</sub>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>PRODARA\</h3>
+&#x20;     \<p>A student productivity dashboard concept focused on task management and academic organization.\</p>
+&#x20;     \<p>\<sub>REACT · VITE · TAILWIND CSS\</sub>\</p>
+&#x20;     \<sub>IN DEVELOPMENT\</sub>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>PERSONAL PORTFOLIO\</h3>
+&#x20;     \<p>A personal space showcasing my work, frontend experiments, and approach to interface design.\</p>
+&#x20;     \<p>\<sub>FRONTEND · ANIMATIONS · UI/UX\</sub>\</p>
+&#x20;     \<a href="[https://nateportfolio.vercel.app/](https://nateportfolio.vercel.app/)">VIEW PORTFOLIO ↗\</a>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
+
+---
+
+## 04 / GITHUB STATISTICS
+
+### Numbers tell part of the story.
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Nate-systemp&show_icons=true&hide_border=true&bg_color=0D0D0F&title_color=E5E7EB&text_color=9CA3AF&icon_color=C0C0C0&ring_color=C0C0C0&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Nate-systemp\&show_icons=true\&hide_border=true\&bg_color=0D0D0F\&title_color=E5E7EB\&text_color=9CA3AF\&icon_color=C0C0C0\&ring_color=C0C0C0\&include_all_commits=true)" />
+&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=Nate-systemp&hide_border=true&background=0D0D0F&ring=C0C0C0&fire=E5E7EB&currStreakLabel=C0C0C0&sideLabels=9CA3AF&currStreakNum=FFFFFF&sideNums=E5E7EB&dates=777777](https://streak-stats.demolab.com?user=Nate-systemp\&hide_border=true\&background=0D0D0F\&ring=C0C0C0\&fire=E5E7EB\&currStreakLabel=C0C0C0\&sideLabels=9CA3AF\&currStreakNum=FFFFFF\&sideNums=E5E7EB\&dates=777777)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nate-systemp&layout=donut-vertical&hide_border=true&bg_color=0D0D0F&title_color=E5E7EB&text_color=9CA3AF&langs_count=6](https://github-readme-stats.vercel.app/api/top-langs/?username=Nate-systemp\&layout=donut-vertical\&hide_border=true\&bg_color=0D0D0F\&title_color=E5E7EB\&text_color=9CA3AF\&langs_count=6)" />
+\</p>
+
+---
+
+## 05 / CONTRIBUTION ACTIVITY
+
+### Every commit is a step forward.
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Nate-systemp&bg_color=0D0D0F&color=9CA3AF&line=C0C0C0&point=FFFFFF&area=true&area_color=444444&hide_border=true&custom_title=CONTRIBUTION%20HISTORY](https://github-readme-activity-graph.vercel.app/graph?username=Nate-systemp\&bg_color=0D0D0F\&color=9CA3AF\&line=C0C0C0\&point=FFFFFF\&area=true\&area_color=444444\&hide_border=true\&custom_title=CONTRIBUTION%20HISTORY)" width="100%" />
+\</p>
+
+### Contribution snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Nate-systemp/Nate-systemp/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Nate-systemp/Nate-systemp/output/github-contribution-grid-snake.svg)" width="100%" alt="GitHub contribution snake animation" />
+\</p>
+
+---
+
+## 06 / BEYOND THE CODE
+
+### Good software is more than code.
+
+I'm particularly interested in the intersection of design and development.
+
+- **Design thinking** — Making interfaces intuitive and purposeful.
+- **Visual hierarchy** — Creating clarity through typography, spacing, and composition.
+- **Microinteractions** — Giving interfaces personality through subtle feedback.
+- **Accessibility** — Making experiences usable by more people.
+- **Continuous learning** — Experimenting, improving, and building better things.
+
+---
+
+## 07 / LET'S CONNECT
+
+### Have something interesting in mind?
+
+I'm open to opportunities in Front-End Development and UI/UX Design.
+
+\<p align="center">   \<a href="[https://nateportfolio.vercel.app](https://nateportfolio.vercel.app)">     \<img src="[https://img.shields.io/badge/PORTFOLIO-0D0D0F?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-0D0D0F?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Nate-systemp](https://github.com/Nate-systemp)">     \<img src="[https://img.shields.io/badge/GITHUB-0D0D0F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0D0D0F?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/EMAIL-0D0D0F?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-0D0D0F?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<sub>THOUGHTFULLY DESIGNED. INTENTIONALLY BUILT.\</sub>
+&#x20; \<br/>\<br/>
+&#x20; \<sub>© 2026 NATHANIEL PANGILINAN\</sub>
+\</p>
